@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منصة محمد رمضان الحرباوي التعليمية</title>
+<meta name="description" content="منصة محمد رمضان الحرباوي التعليمية - كورسات، مذكرات، امتحانات، فيديوهات وتحديثات تعليمية. بالتعاون مع منصة يبادر.">
+<meta name="keywords" content="محمد رمضان الحرباوي, منصة تعليمية, يبادر, كورسات, امتحانات, مذكرات, تعليم">
+<meta name="author" content="محمد رمضان الحرباوي">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://mhmdrmdan.yobader.com/">
+<meta property="og:title" content="منصة محمد رمضان الحرباوي التعليمية">
+<meta property="og:description" content="تعلم، تابع التحديثات، وادخل إلى منصتنا التعليمية بسهولة.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mhmdrmdan.yobader.com/">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+font-family:Tahoma,Arial,sans-serif;
+background:#07111f;color:#f8fafc;line-height:1.7;
+overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+.topbar{
+background:#020817;border-bottom:1px solid rgba(255,255,255,.08);
+padding:9px 0;text-align:center;color:#94a3b8;font-size:13px
+}
+.topbar b{color:#67e8f9}
+nav{
+position:sticky;top:0;z-index:50;
+background:rgba(7,17,31,.82);backdrop-filter:blur(15px);
+border-bottom:1px solid rgba(255,255,255,.08)
+}
+.nav-inner{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:900;font-size:18px}
+.logo span{color:#67e8f9}
+.nav-links{display:flex;gap:22px;color:#cbd5e1;font-size:14px}
+.nav-links a:hover{color:#67e8f9}
+.nav-btn{background:linear-gradient(135deg,#67e8f9,#a5b4fc);color:#06111d;padding:10px 17px;border-radius:12px;font-weight:800}
+.hero{
+position:relative;padding:105px 0 85px;text-align:center;overflow:hidden;
+background:
+radial-gradient(circle at 20% 20%,rgba(34,211,238,.17),transparent 30%),
+radial-gradient(circle at 80% 70%,rgba(129,140,248,.18),transparent 30%)
+}
+.hero:before,.hero:after{
+content:"";position:absolute;border-radius:50%;filter:blur(65px);opacity:.22
+}
+.hero:before{width:220px;height:220px;background:#22d3ee;top:-100px;right:-60px}
+.hero:after{width:260px;height:260px;background:#6366f1;bottom:-150px;left:-80px}
+.badge{
+display:inline-block;padding:8px 16px;border:1px solid rgba(103,232,249,.3);
+background:rgba(103,232,249,.08);color:#67e8f9;border-radius:999px;font-size:13px;margin-bottom:20px
+}
+h1{font-size:clamp(34px,6vw,68px);line-height:1.15;margin-bottom:20px}
+.gradient{
+background:linear-gradient(90deg,#67e8f9,#a5b4fc,#c4b5fd);
+-webkit-background-clip:text;background-clip:text;color:transparent
+}
+.hero p{max-width:780px;margin:auto;color:#cbd5e1;font-size:18px}
+.actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin:32px 0}
+.btn{
+display:inline-flex;align-items:center;justify-content:center;gap:8px;
+padding:14px 23px;border-radius:14px;font-weight:900;transition:.2s;
+background:linear-gradient(135deg,#67e8f9,#a5b4fc);color:#06111d;
+box-shadow:0 10px 30px rgba(34,211,238,.12)
+}
+.btn:hover{transform:translateY(-3px)}
+.btn.dark{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.12);box-shadow:none}
+.stats{
+display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:42px
+}
+.stat{
+padding:22px 10px;border-radius:18px;background:rgba(255,255,255,.045);
+border:1px solid rgba(255,255,255,.08)
+}
+.stat strong{display:block;font-size:28px;color:#67e8f9}
+.stat span{color:#94a3b8;font-size:13px}
+section{padding:78px 0}
+.section-title{text-align:center;margin-bottom:38px}
+.section-title h2{font-size:32px;margin-bottom:8px}
+.section-title p{color:#94a3b8}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card{
+padding:27px;border-radius:22px;background:rgba(15,23,42,.72);
+border:1px solid rgba(255,255,255,.08);transition:.25s
+}
+.card:hover{transform:translateY(-6px);border-color:rgba(103,232,249,.25)}
+.icon{
+width:52px;height:52px;display:grid;place-items:center;border-radius:15px;
+background:rgba(103,232,249,.09);font-size:25px;margin-bottom:18px
+}
+.card h3{margin-bottom:8px}.card p{color:#94a3b8;font-size:14px}
+.updates{display:grid;gap:12px;max-width:850px;margin:auto}
+.update{
+display:flex;align-items:center;gap:15px;padding:18px;border-radius:16px;
+background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.07)
+}
+.update .dot{width:10px;height:10px;background:#67e8f9;border-radius:50%;flex:none}
+.update small{color:#64748b;display:block}
+.cta{
+margin-top:20px;text-align:center;padding:48px 25px;border-radius:28px;
+background:linear-gradient(135deg,rgba(34,211,238,.11),rgba(99,102,241,.12));
+border:1px solid rgba(103,232,249,.14)
+}
+.faq{max-width:850px;margin:auto;display:grid;gap:10px}
+details{
+background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08);
+border-radius:15px;padding:17px 20px
+}
+summary{cursor:pointer;font-weight:800}
+details p{color:#94a3b8;padding-top:12px;font-size:14px}
+footer{
+padding:40px 0;background:#020817;border-top:1px solid rgba(255,255,255,.08);
+text-align:center;color:#94a3b8;font-size:13px
+}
+footer b{color:#fff}
+.whatsapp{
+position:fixed;left:20px;bottom:20px;width:61px;height:61px;z-index:100;
+display:grid;place-items:center;border-radius:50%;background:#25D366;color:#fff;
+font-size:27px;box-shadow:0 12px 30px rgba(0,0,0,.35);transition:.2s
+}
+.whatsapp:hover{transform:scale(1.08)}
+#top{
+position:fixed;right:20px;bottom:20px;width:44px;height:44px;z-index:90;
+border:0;border-radius:50%;background:#172554;color:#fff;cursor:pointer;
+display:none;font-size:19px
+}
+.toast{
+position:fixed;right:20px;top:90px;z-index:200;padding:13px 18px;
+border-radius:12px;background:#111827;border:1px solid rgba(255,255,255,.1);
+display:none;color:#e2e8f0;font-size:13px
+}
+@media(max-width:800px){
+.nav-links{display:none}.stats{grid-template-columns:repeat(2,1fr)}
+.grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:550px){
+.hero{padding:75px 0 60px}.grid{grid-template-columns:1fr}
+.stats{grid-template-columns:1fr 1fr}
+.nav-btn{padding:9px 12px;font-size:12px}
+h1{font-size:39px}.hero p{font-size:15px}
+section{padding:60px 0}
+}
+
+/* إضافات النسخة المتقدمة */
+body.light{background:#f1f5f9;color:#0f172a}
+body.light nav{background:rgba(255,255,255,.86);border-color:#cbd5e1}
+body.light .card,body.light .update,body.light details,body.light .stat{background:#fff;border-color:#dbe3ee}
+body.light .hero p,body.light .section-title p,body.light .card p,body.light details p{color:#475569}
+body.light .nav-links{color:#334155}
+body.light .topbar,body.light footer{background:#e2e8f0;color:#475569}
+body.light footer{border-color:#cbd5e1}
+.section-alt{background:rgba(255,255,255,.018);border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05)}
+.materials .card{position:relative}
+.materials .tag{position:absolute;top:18px;left:18px;padding:4px 9px;border-radius:999px;background:rgba(103,232,249,.1);color:#67e8f9;font-size:11px}
+.roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.road{padding:23px 16px;border-radius:20px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08);text-align:center}
+.road .circle{width:46px;height:46px;margin:0 auto 13px;display:grid;place-items:center;border-radius:50%;background:rgba(103,232,249,.1);color:#67e8f9;font-weight:900}
+.team{display:grid;grid-template-columns:280px 1fr;gap:25px;align-items:center}
+.profile{padding:30px;text-align:center;border-radius:24px;background:linear-gradient(145deg,rgba(103,232,249,.1),rgba(99,102,241,.08));border:1px solid rgba(255,255,255,.09)}
+.avatar{width:100px;height:100px;border-radius:50%;margin:0 auto 15px;display:grid;place-items:center;font-size:42px;background:linear-gradient(135deg,#67e8f9,#a5b4fc);color:#06111d}
+.timeline{display:grid;gap:12px}
+.timeline-item{display:flex;gap:14px;align-items:flex-start;padding:17px;border-radius:16px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.07)}
+.timeline-item b{color:#67e8f9}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.review{padding:22px;border-radius:20px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08)}
+.stars{color:#facc15;letter-spacing:2px;margin-bottom:9px}
+.contact-box{max-width:760px;margin:auto;padding:25px;border-radius:23px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.input,.textarea{width:100%;padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:rgba(0,0,0,.15);color:#fff;outline:none;font-family:inherit}
+.textarea{min-height:120px;resize:vertical;margin-top:12px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.68);z-index:300;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.show{display:flex}
+.modal-box{width:min(520px,100%);padding:30px;border-radius:24px;background:#0f172a;border:1px solid rgba(255,255,255,.1);text-align:center}
+.close{float:left;border:0;background:transparent;color:#94a3b8;font-size:25px;cursor:pointer}
+.countdown{display:flex;justify-content:center;gap:10px;margin:22px 0}
+.time{min-width:70px;padding:12px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08)}
+.time b{display:block;font-size:25px;color:#67e8f9}
+.theme-btn{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.06);color:#fff;border-radius:10px;padding:9px 12px;cursor:pointer}
+body.light .theme-btn{color:#0f172a;background:#fff;border-color:#cbd5e1}
+.socials{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+.socials a{padding:9px 14px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);font-size:13px}
+.loader{position:fixed;inset:0;z-index:500;background:#07111f;display:grid;place-items:center;transition:opacity .35s}
+.loader.hide{opacity:0;pointer-events:none}
+.loader-ring{width:55px;height:55px;border:4px solid rgba(255,255,255,.12);border-top-color:#67e8f9;border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:800px){.roadmap{grid-template-columns:1fr 1fr}.team{grid-template-columns:1fr}.review-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:550px){.roadmap,.review-grid,.form-grid{grid-template-columns:1fr}.time{min-width:58px}}
+
+
+/* ===== النسخة النهائية المتقدمة ===== */
+.search-box{max-width:760px;margin:0 auto 25px;position:relative}
+.search-box input{width:100%;padding:16px 50px 16px 18px;border-radius:15px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);color:#fff;font-family:inherit;outline:none}
+.search-box span{position:absolute;right:18px;top:13px;font-size:22px}
+.filter-row{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-bottom:22px}
+.filter{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);color:#cbd5e1;border-radius:999px;padding:8px 14px;cursor:pointer;font-family:inherit}
+.filter.active{background:rgba(103,232,249,.13);color:#67e8f9;border-color:rgba(103,232,249,.3)}
+.course-card{display:flex;flex-direction:column}
+.course-card .course-bottom{margin-top:auto;padding-top:18px}
+.progress{height:7px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin:9px 0}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,#67e8f9,#a5b4fc);border-radius:99px}
+.course-meta{display:flex;justify-content:space-between;color:#94a3b8;font-size:12px}
+.feature-list{display:grid;gap:10px;margin-top:17px}
+.feature-list div{padding:13px 15px;border-radius:13px;background:rgba(255,255,255,.04);color:#cbd5e1}
+.login-panel{max-width:680px;margin:auto;padding:28px;border-radius:24px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08)}
+.form-stack{display:grid;gap:12px}
+.primary-input{width:100%;padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:rgba(0,0,0,.15);color:#fff;font-family:inherit;outline:none}
+.notice-box{padding:15px;border-radius:14px;background:rgba(250,204,21,.07);border:1px solid rgba(250,204,21,.18);color:#fde68a;font-size:13px;margin-bottom:14px}
+.leaderboard{display:grid;gap:10px;max-width:780px;margin:auto}
+.rank{display:grid;grid-template-columns:50px 1fr auto;align-items:center;gap:12px;padding:15px;border-radius:15px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.07)}
+.rank-no{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:rgba(103,232,249,.1);color:#67e8f9;font-weight:900}
+.points{color:#facc15;font-weight:900}
+.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;max-width:780px;margin:auto}
+.day{padding:12px 5px;text-align:center;border-radius:10px;background:rgba(255,255,255,.04);color:#94a3b8;font-size:12px}
+.day.event{background:rgba(103,232,249,.1);color:#67e8f9;border:1px solid rgba(103,232,249,.2)}
+.notification-list{display:grid;gap:10px;max-width:780px;margin:auto}
+.notification{display:flex;gap:12px;padding:15px;border-radius:15px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.07)}
+.notification b{display:block;margin-bottom:3px}
+.notification small{color:#94a3b8}
+.chat-widget{position:fixed;right:20px;bottom:78px;width:min(350px,calc(100% - 40px));z-index:120;display:none}
+.chat-widget.open{display:block}
+.chat-box{border-radius:20px;background:#0f172a;border:1px solid rgba(255,255,255,.1);box-shadow:0 20px 60px rgba(0,0,0,.4);overflow:hidden}
+.chat-head{padding:15px;background:linear-gradient(135deg,rgba(34,211,238,.14),rgba(99,102,241,.14));display:flex;justify-content:space-between}
+.chat-body{padding:15px}
+.chat-message{padding:12px;border-radius:14px;background:rgba(255,255,255,.05);color:#cbd5e1;font-size:13px;margin-bottom:10px}
+.chat-input{width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:rgba(0,0,0,.15);color:#fff;font-family:inherit}
+.chat-toggle{position:fixed;right:20px;bottom:20px;width:51px;height:51px;z-index:125;border:0;border-radius:50%;background:#6366f1;color:#fff;cursor:pointer;font-size:22px;box-shadow:0 10px 25px rgba(0,0,0,.3)}
+.install-btn{display:none}
+.policy-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.policy{padding:20px;border-radius:18px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08)}
+body.light .search-box input,body.light .primary-input,body.light .chat-input{background:#fff;color:#0f172a;border-color:#cbd5e1}
+body.light .filter{color:#334155;background:#fff;border-color:#cbd5e1}
+body.light .rank,body.light .notification,body.light .day,body.light .policy{background:#fff;border-color:#dbe3ee}
+body.light .login-panel{background:#fff;border-color:#dbe3ee}
+body.light .chat-box{background:#fff;border-color:#dbe3ee}
+body.light .chat-message{background:#f1f5f9;color:#334155}
+@media(max-width:700px){.policy-grid{grid-template-columns:1fr}.calendar{grid-template-columns:repeat(4,1fr)}}
+
+</style>
+</head>
+
+<body>
+<div class="loader" id="loader"><div><div class="loader-ring"></div><p style="margin-top:12px;color:#94a3b8">جاري تجهيز المنصة...</p></div></div>
+
+<div class="topbar">
+✨ تم تجهيز المنصة وتوفير التحديثات الجديدة — <b>محمد رمضان الحرباوي</b>
+</div>
+
+<nav>
+<div class="container nav-inner">
+<a href="#" class="logo">منصة <span>محمد رمضان الحرباوي</span></a>
+<div class="nav-links">
+<a href="#services">الخدمات</a>
+<a href="#courses">المحتوى</a>
+<a href="#student">حساب الطالب</a>
+<a href="#updates">التحديثات</a>
+<a href="#faq">الأسئلة الشائعة</a>
+</div>
+<div style="display:flex;align-items:center;gap:8px">
+<button class="theme-btn" onclick="toggleTheme()" title="تغيير المظهر">☀️</button>
+<a class="nav-btn" href="https://mhmdrmdan.yobader.com/" target="_blank" rel="noopener">دخول المنصة</a>
+</div>
+</div>
+</nav>
+
+<header class="hero">
+<div class="container">
+<div class="badge">🎓 منصة تعليمية متطورة</div>
+<h1>مرحبًا بك في<br><span class="gradient">منصة محمد رمضان الحرباوي</span></h1>
+<p>
+تم تجهيز منصتنا وتوفير أحدث التحديثات التعليمية لتوفير تجربة أفضل للطلاب،
+مع إمكانية الوصول إلى الدروس والكورسات والمذكرات والامتحانات بسهولة.
+</p>
+
+<div class="actions">
+<a class="btn" href="https://mhmdrmdan.yobader.com/" target="_blank" rel="noopener">🚀 دخول المنصة</a>
+<a class="btn dark" href="https://www.google.com/search?q=%D9%85%D8%AD%D9%85%D8%AF+%D8%B1%D9%85%D8%B6%D8%A7%D9%86+%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%D8%A7%D9%88%D9%8A+%D9%85%D9%86%D8%B5%D8%A9+%D9%8A%D8%A8%D8%A7%D8%AF%D8%B1" target="_blank" rel="noopener">🔎 ابحث عبر Google</a>
+<button class="btn dark" onclick="shareSite()">📤 مشاركة</button>
+<button class="btn dark install-btn" id="installBtn" onclick="installSite()">📱 تثبيت الموقع</button>
+</div>
+
+<div class="stats">
+<div class="stat"><strong>24/7</strong><span>الوصول للمنصة</span></div>
+<div class="stat"><strong>📚</strong><span>محتوى تعليمي</span></div>
+<div class="stat"><strong>🎯</strong><span>تجربة منظمة</span></div>
+<div class="stat"><strong>⚡</strong><span>تحديثات مستمرة</span></div>
+</div>
+</div>
+</header>
+
+<section id="services">
+<div class="container">
+<div class="section-title">
+<h2>ماذا ستجد في المنصة؟</h2>
+<p>أدوات ومحتوى يساعدك على تنظيم رحلة التعلم</p>
+</div>
+<div class="grid">
+<div class="card"><div class="icon">🎥</div><h3>الفيديوهات والكورسات</h3><p>الوصول إلى الدروس والكورسات التعليمية من مكان واحد.</p></div>
+<div class="card"><div class="icon">📖</div><h3>المذكرات والملخصات</h3><p>مواد مراجعة منظمة تساعدك على الاستعداد للدراسة والاختبارات.</p></div>
+<div class="card"><div class="icon">📝</div><h3>الامتحانات</h3><p>اختبارات وتدريبات للمراجعة وقياس مستوى الاستعداد.</p></div>
+<div class="card"><div class="icon">🔔</div><h3>التحديثات</h3><p>تابع الإضافات الجديدة والتنبيهات الخاصة بالمنصة.</p></div>
+<div class="card"><div class="icon">📚</div><h3>المكتبة التعليمية</h3><p>مكان منظم للوصول إلى الملفات والموارد التعليمية.</p></div>
+<div class="card"><div class="icon">💬</div><h3>التواصل</h3><p>يمكنك التواصل مباشرة عبر واتساب عند الحاجة إلى المساعدة.</p></div>
+</div>
+</div>
+</section>
+
+
+<section class="section-alt">
+<div class="container">
+<div class="section-title">
+<h2>📚 المواد الدراسية</h2>
+<p>اختر المجال الذي تريد البدء فيه</p>
+</div>
+<div class="grid materials">
+<div class="card"><span class="tag">متاح</span><div class="icon">📖</div><h3>اللغة العربية</h3><p>دروس ومذكرات ومراجعات للغة العربية.</p><div class="actions" style="margin:16px 0 0"><a class="btn" style="width:100%" href="https://mhmdrmdan.yobader.com/" target="_blank">استكشف</a></div></div>
+<div class="card"><span class="tag">متاح</span><div class="icon">🇬🇧</div><h3>اللغة الإنجليزية</h3><p>محتوى ومراجعات وتدريبات تساعدك في الدراسة.</p><div class="actions" style="margin:16px 0 0"><a class="btn" style="width:100%" href="https://mhmdrmdan.yobader.com/" target="_blank">استكشف</a></div></div>
+<div class="card"><span class="tag">متاح</span><div class="icon">🏛️</div><h3>التاريخ</h3><p>دروس ومراجعات ومواد تعليمية منظمة.</p><div class="actions" style="margin:16px 0 0"><a class="btn" style="width:100%" href="https://mhmdrmdan.yobader.com/" target="_blank">استكشف</a></div></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-title">
+<h2>🎁 المحتوى المجاني</h2>
+<p>ابدأ التعلم واستفد من الموارد المتاحة</p>
+</div>
+<div class="grid">
+<div class="card"><div class="icon">🆓</div><h3>دروس مجانية</h3><p>محتوى مجاني متاح للطلاب للمراجعة والاستفادة.</p></div>
+<div class="card"><div class="icon">📄</div><h3>ملفات ومذكرات</h3><p>ملفات تعليمية يمكن الوصول إليها من خلال المنصة.</p></div>
+<div class="card"><div class="icon">📝</div><h3>تدريبات</h3><p>تدريبات تساعدك على اختبار فهمك للمحتوى.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section-alt">
+<div class="container">
+<div class="section-title">
+<h2>🗺️ طريقك داخل المنصة</h2>
+<p>أربع خطوات بسيطة للبدء</p>
+</div>
+<div class="roadmap">
+<div class="road"><div class="circle">1</div><h3>الدخول</h3><p>ادخل إلى المنصة الرسمية.</p></div>
+<div class="road"><div class="circle">2</div><h3>اختيار المحتوى</h3><p>اختر المادة أو الكورس المناسب.</p></div>
+<div class="road"><div class="circle">3</div><h3>التعلم</h3><p>شاهد الدروس وراجع الملفات.</p></div>
+<div class="road"><div class="circle">4</div><h3>المراجعة</h3><p>اختبر نفسك واستعد بشكل أفضل.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-title">
+<h2>👨‍💻 عن المنصة</h2>
+<p>تعرف على صاحب المشروع</p>
+</div>
+<div class="team">
+<div class="profile">
+<div class="avatar">م</div>
+<h3>محمد رمضان الحرباوي</h3>
+<p style="color:#94a3b8">مؤسس ومطور المنصة</p>
+</div>
+<div>
+<h2 style="margin-bottom:12px">هدفنا تقديم تجربة تعليمية منظمة 🚀</h2>
+<p style="color:#94a3b8">نسعى إلى توفير محتوى تعليمي وموارد تساعد الطلاب على الوصول إلى الدروس والمذكرات والاختبارات والتحديثات من مكان واحد، مع تطوير المنصة بصورة مستمرة.</p>
+<div class="socials">
+<a href="https://mhmdrmdan.yobader.com/" target="_blank">🌐 المنصة الرسمية</a>
+<a href="https://wa.me/201500492203" target="_blank">🟢 واتساب</a>
+<a href="https://www.google.com/search?q=%D9%85%D8%AD%D9%85%D8%AF+%D8%B1%D9%85%D8%B6%D8%A7%D9%86+%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%D8%A7%D9%88%D9%8A" target="_blank">🔎 Google</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section-alt">
+<div class="container">
+<div class="section-title">
+<h2>📅 خطة التحديثات</h2>
+<p>أفكار التطوير المستمرة للمنصة</p>
+</div>
+<div class="timeline">
+<div class="timeline-item"><span>⚡</span><div><b>تحديثات دورية</b><br><span style="color:#94a3b8">إضافة وتحسين المحتوى والواجهة باستمرار.</span></div></div>
+<div class="timeline-item"><span>📚</span><div><b>محتوى جديد</b><br><span style="color:#94a3b8">إضافة دروس وملفات ومراجعات جديدة عند تجهيزها.</span></div></div>
+<div class="timeline-item"><span>🧪</span><div><b>تطوير الاختبارات</b><br><span style="color:#94a3b8">تطوير التدريبات والاختبارات لتكون أكثر فائدة.</span></div></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-title">
+<h2>⭐ آراء الطلاب</h2>
+<p>قسم جاهز لإضافة الآراء الحقيقية لاحقًا</p>
+</div>
+<div class="review-grid">
+<div class="review"><div class="stars">★★★★★</div><p>“واجهة منظمة وسهلة الوصول للمحتوى.”</p><small style="color:#64748b">طالب — مثال تجريبي</small></div>
+<div class="review"><div class="stars">★★★★★</div><p>“منصة بسيطة ومناسبة للمراجعة.”</p><small style="color:#64748b">طالب — مثال تجريبي</small></div>
+<div class="review"><div class="stars">★★★★★</div><p>“التحديثات الجديدة تجعل الوصول للمحتوى أسهل.”</p><small style="color:#64748b">طالب — مثال تجريبي</small></div>
+</div>
+</div>
+</section>
+
+<section class="section-alt">
+<div class="container">
+<div class="section-title">
+<h2>⏳ التحديث القادم</h2>
+<p>عداد تجريبي يمكنك تغيير موعده من الكود</p>
+</div>
+<div class="countdown">
+<div class="time"><b id="days">00</b><span>يوم</span></div>
+<div class="time"><b id="hours">00</b><span>ساعة</span></div>
+<div class="time"><b id="mins">00</b><span>دقيقة</span></div>
+<div class="time"><b id="secs">00</b><span>ثانية</span></div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<div class="section-title">
+<h2>📨 تواصل معنا</h2>
+<p>اكتب رسالتك وسيتم فتح واتساب لإرسالها</p>
+</div>
+<div class="contact-box">
+<div class="form-grid">
+<input class="input" id="contactName" placeholder="الاسم">
+<input class="input" id="contactSubject" placeholder="الموضوع">
+</div>
+<textarea class="textarea" id="contactMessage" placeholder="اكتب رسالتك هنا..."></textarea>
+<div class="actions" style="margin-bottom:0">
+<button class="btn" onclick="sendWhatsApp()">🟢 إرسال عبر واتساب</button>
+</div>
+</div>
+</div>
+</section>
+
+
+<section class="section-alt" id="courses">
+<div class="container">
+<div class="section-title">
+<h2>🔎 اكتشف محتوى المنصة</h2>
+<p>ابحث عن المحتوى واستخدم التصنيفات للوصول بسرعة</p>
+</div>
+<div class="search-box"><span>🔍</span><input id="courseSearch" oninput="filterCourses()" placeholder="ابحث عن كورس أو مادة أو محتوى..."></div>
+<div class="filter-row">
+<button class="filter active" onclick="setFilter('all',this)">الكل</button>
+<button class="filter" onclick="setFilter('arabic',this)">العربية</button>
+<button class="filter" onclick="setFilter('english',this)">الإنجليزية</button>
+<button class="filter" onclick="setFilter('history',this)">التاريخ</button>
+</div>
+<div class="grid" id="courseGrid">
+<div class="card course-card" data-cat="arabic" data-name="اللغة العربية البلاغة والمراجعة"><div class="icon">📖</div><h3>اللغة العربية</h3><p>دروس ومراجعات ومواد مساعدة.</p><div class="course-bottom"><div class="course-meta"><span>تقدم تجريبي</span><span>65%</span></div><div class="progress"><i style="width:65%"></i></div><a class="btn" style="width:100%;margin-top:10px" href="https://mhmdrmdan.yobader.com/" target="_blank">دخول المحتوى</a></div></div>
+<div class="card course-card" data-cat="english" data-name="اللغة الإنجليزية كورسات ومراجعة"><div class="icon">🇬🇧</div><h3>اللغة الإنجليزية</h3><p>محتوى ومراجعات وتدريبات.</p><div class="course-bottom"><div class="course-meta"><span>تقدم تجريبي</span><span>40%</span></div><div class="progress"><i style="width:40%"></i></div><a class="btn" style="width:100%;margin-top:10px" href="https://mhmdrmdan.yobader.com/" target="_blank">دخول المحتوى</a></div></div>
+<div class="card course-card" data-cat="history" data-name="التاريخ مراجعة ودروس"><div class="icon">🏛️</div><h3>التاريخ</h3><p>دروس ومراجعات وملفات تعليمية.</p><div class="course-bottom"><div class="course-meta"><span>تقدم تجريبي</span><span>25%</span></div><div class="progress"><i style="width:25%"></i></div><a class="btn" style="width:100%;margin-top:10px" href="https://mhmdrmdan.yobader.com/" target="_blank">دخول المحتوى</a></div></div>
+</div>
+</div>
+</section>
+
+<section id="student">
+<div class="container">
+<div class="section-title">
+<h2>👤 حساب الطالب</h2>
+<p>واجهة جاهزة للربط بقاعدة بيانات مستقبلًا</p>
+</div>
+<div class="login-panel">
+<div class="notice-box">ℹ️ هذه الواجهة تجريبية حاليًا. تسجيل الحسابات الحقيقي وحفظ البيانات يحتاج Backend وقاعدة بيانات.</div>
+<div class="form-stack">
+<input class="primary-input" id="studentName" placeholder="اسم الطالب">
+<input class="primary-input" id="studentEmail" type="email" placeholder="البريد الإلكتروني">
+<input class="primary-input" id="studentPassword" type="password" placeholder="كلمة المرور">
+<button class="btn" onclick="demoLogin()">🔐 تسجيل الدخول التجريبي</button>
+</div>
+<div id="studentWelcome" style="display:none;margin-top:15px;color:#67e8f9"></div>
+<div class="feature-list">
+<div>📈 متابعة تقدم الكورسات</div>
+<div>🏅 شهادات الإنجاز</div>
+<div>❤️ حفظ المحتوى في المفضلة</div>
+<div>🔔 استقبال تحديثات المنصة</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section-alt">
+<div class="container">
+<div class="section-title">
+<h2>🏅 الإنجازات والنقاط</h2>
+<p>نظام تحفيزي جاهز للتفعيل مع الحسابات الحقيقية</p>
+</div>
+<div class="grid">
+<div class="card"><div class="icon">🔥</div><h3>سلسلة التعلم</h3><p>تابع تقدمك وحافظ على استمراريتك في التعلم.</p></div>
+<div class="card"><div class="icon">🏆</div><h3>الشارات</h3><p>احصل على شارات عند إكمال الأنشطة التعليمية.</p></div>
+<div class="card"><div class="icon">🎓</div><h3>الشهادات</h3><p>قسم جاهز لإضافة شهادات إتمام الكورسات مستقبلًا.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-title">
+<h2>🏆 لوحة المتصدرين</h2>
+<p>بيانات تجريبية — يتم ربطها بقاعدة البيانات لاحقًا</p>
+</div>
+<div class="leaderboard">
+<div class="rank"><span class="rank-no">1</span><div><b>طالب متميز</b><br><small style="color:#94a3b8">إكمال محتوى متنوع</small></div><span class="points">980 نقطة</span></div>
+<div class="rank"><span class="rank-no">2</span><div><b>طالب مجتهد</b><br><small style="color:#94a3b8">مراجعة واختبارات</small></div><span class="points">860 نقطة</span></div>
+<div class="rank"><span class="rank-no">3</span><div><b>طالب نشيط</b><br><small style="color:#94a3b8">استمرارية في التعلم</small></div><span class="points">740 نقطة</span></div>
+</div>
+</div>
+</section>
+
+<section class="section-alt">
+<div class="container">
+<div class="section-title">
+<h2>🗓️ تقويم الاختبارات والتحديثات</h2>
+<p>أيام مميزة تجريبية ويمكن تعديلها لاحقًا</p>
+</div>
+<div class="calendar">
+<div class="day">السبت</div><div class="day">الأحد</div><div class="day">الاثنين</div><div class="day">الثلاثاء</div><div class="day">الأربعاء</div><div class="day">الخميس</div><div class="day">الجمعة</div>
+<div class="day">1</div><div class="day">2</div><div class="day event">3<br>📢</div><div class="day">4</div><div class="day">5</div><div class="day event">6<br>📝</div><div class="day">7</div>
+<div class="day">8</div><div class="day">9</div><div class="day">10</div><div class="day event">11<br>📚</div><div class="day">12</div><div class="day">13</div><div class="day">14</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-title">
+<h2>🔔 مركز الإشعارات</h2>
+<p>تابع أهم التنبيهات والتحديثات</p>
+</div>
+<div class="notification-list">
+<div class="notification"><span>📢</span><div><b>تحديث جديد</b><small>تم تطوير واجهة المنصة وإضافة أقسام جديدة.</small></div></div>
+<div class="notification"><span>📚</span><div><b>محتوى جديد</b><small>يمكن إضافة الدروس والملفات الجديدة من المنصة الرسمية.</small></div></div>
+<div class="notification"><span>🟢</span><div><b>التواصل</b><small>خدمة التواصل عبر واتساب متاحة من الموقع.</small></div></div>
+</div>
+</div>
+</section>
+
+<section class="section-alt">
+<div class="container">
+<div class="section-title">
+<h2>🧪 اختبار تجريبي سريع</h2>
+<p>اختبر معلوماتك — نموذج واجهة جاهز للتطوير</p>
+</div>
+<div class="login-panel">
+<div id="quiz">
+<p style="margin-bottom:12px"><b>السؤال:</b> ما الهدف الأساسي من المنصة؟</p>
+<label style="display:block;margin:8px 0"><input type="radio" name="q" value="a"> توفير محتوى تعليمي منظم</label>
+<label style="display:block;margin:8px 0"><input type="radio" name="q" value="b"> لعبة إلكترونية</label>
+<label style="display:block;margin:8px 0"><input type="radio" name="q" value="c"> متجر</label>
+<button class="btn" style="margin-top:12px" onclick="checkQuiz()">تصحيح الإجابة</button>
+<p id="quizResult" style="margin-top:12px"></p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-title">
+<h2>🔐 الخصوصية وشروط الاستخدام</h2>
+<p>معلومات أساسية للزوار</p>
+</div>
+<div class="policy-grid">
+<div class="policy"><h3>🔒 الخصوصية</h3><p style="color:#94a3b8;margin-top:8px">لا تطلب هذه الصفحة بيانات حساسة. أي نظام حسابات حقيقي يجب أن يستخدم حماية مناسبة وقاعدة بيانات آمنة.</p></div>
+<div class="policy"><h3>📋 الاستخدام</h3><p style="color:#94a3b8;margin-top:8px">المحتوى التعليمي المعروض في هذه الصفحة تعريفي، ويتم الوصول إلى المحتوى الفعلي عبر المنصة الرسمية.</p></div>
+</div>
+</div>
+</section>
+
+<section id="updates">
+<div class="container">
+<div class="section-title">
+<h2>📢 آخر التحديثات</h2>
+<p>تابع جديد المنصة أولًا بأول</p>
+</div>
+<div class="updates">
+<div class="update"><span class="dot"></span><div><b>تم تجهيز المنصة</b><small>تم تحديث واجهة الموقع وتجهيزها للطلاب.</small></div></div>
+<div class="update"><span class="dot"></span><div><b>تحديثات تعليمية جديدة</b><small>سيتم إضافة محتوى وموارد جديدة باستمرار.</small></div></div>
+<div class="update"><span class="dot"></span><div><b>التواصل عبر واتساب</b><small>يمكنك التواصل معنا مباشرة من الزر الموجود أسفل الصفحة.</small></div></div>
+</div>
+
+<div class="cta">
+<h2>جاهز تبدأ؟ 🚀</h2>
+<p style="color:#94a3b8;margin:8px 0 22px">ادخل إلى المنصة الآن واستكشف المحتوى المتاح.</p>
+<a class="btn" href="https://mhmdrmdan.yobader.com/" target="_blank" rel="noopener">فتح المنصة الآن</a>
+<a class="btn dark" href="#contact">📱 تحميل التطبيق قريبًا</a>
+</div>
+</div>
+</section>
+
+<section id="faq">
+<div class="container">
+<div class="section-title">
+<h2>❓ الأسئلة الشائعة</h2>
+<p>إجابات سريعة على أهم الأسئلة</p>
+</div>
+<div class="faq">
+<details><summary>كيف أدخل إلى المنصة؟</summary><p>اضغط على أي زر «دخول المنصة» الموجود في الموقع، وسيتم نقلك إلى المنصة الرسمية.</p></details>
+<details><summary>هل يمكنني الوصول إليها من الهاتف؟</summary><p>نعم، الموقع والمنصة مصممان للعمل على الهواتف والأجهزة اللوحية وأجهزة الكمبيوتر.</p></details>
+<details><summary>كيف أتواصل مع إدارة المنصة؟</summary><p>اضغط على أيقونة واتساب الخضراء الموجودة أسفل الشاشة للتواصل مباشرة.</p></details>
+<details><summary>كيف أعرف التحديثات الجديدة؟</summary><p>تابع قسم «آخر التحديثات» على هذه الصفحة والمنصة الرسمية.</p></details>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p><b>برعاية محمد رمضان الحرباوي</b></p>
+<p>بالتعاون مع منصة يبادر</p>
+<p>📱 واتساب: 01500492203</p>
+<p style="margin-top:12px">© 2026 جميع الحقوق محفوظة</p>
+</div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/201500492203?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A9" target="_blank" rel="noopener" aria-label="واتساب" title="تواصل عبر واتساب">☎</a>
+<button id="top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<div class="toast" id="toast">تم نسخ رابط المنصة ✅</div>
+
+<script>
+window.addEventListener('load',function(){
+setTimeout(()=>document.getElementById('loader').classList.add('hide'),350);
+});
+
+window.addEventListener('scroll',function(){
+document.getElementById('top').style.display=window.scrollY>500?'grid':'none';
+});
+
+async function shareSite(){
+const data={title:'منصة محمد رمضان الحرباوي التعليمية',text:'ادخل إلى منصة محمد رمضان الحرباوي التعليمية',url:'https://mhmdrmdan.yobader.com/'};
+try{
+if(navigator.share){await navigator.share(data);}
+else{
+await navigator.clipboard.writeText(data.url);
+showToast('تم نسخ رابط المنصة ✅');
+}
+}catch(e){}
+}
+
+function showToast(msg){
+const t=document.getElementById('toast');
+t.textContent=msg;t.style.display='block';
+setTimeout(()=>t.style.display='none',2200);
+}
+
+function toggleTheme(){
+document.body.classList.toggle('light');
+const light=document.body.classList.contains('light');
+localStorage.setItem('theme',light?'light':'dark');
+document.querySelector('.theme-btn').textContent=light?'🌙':'☀️';
+}
+if(localStorage.getItem('theme')==='light'){
+document.body.classList.add('light');
+document.querySelector('.theme-btn').textContent='🌙';
+}
+
+function sendWhatsApp(){
+const name=document.getElementById('contactName').value.trim();
+const subject=document.getElementById('contactSubject').value.trim();
+const message=document.getElementById('contactMessage').value.trim();
+if(!name && !message){showToast('اكتب الاسم والرسالة أولًا');return;}
+const text=`مرحبًا، أنا ${name||'طالب'}%0Aالموضوع: ${subject||'استفسار'}%0Aالرسالة: ${message}`;
+window.open('https://wa.me/201500492203?text='+text,'_blank');
+}
+
+const target=new Date();
+target.setDate(target.getDate()+14);
+function countdown(){
+const diff=Math.max(0,target-new Date());
+const d=Math.floor(diff/86400000);
+const h=Math.floor(diff%86400000/3600000);
+const m=Math.floor(diff%3600000/60000);
+const s=Math.floor(diff%60000/1000);
+document.getElementById('days').textContent=String(d).padStart(2,'0');
+document.getElementById('hours').textContent=String(h).padStart(2,'0');
+document.getElementById('mins').textContent=String(m).padStart(2,'0');
+document.getElementById('secs').textContent=String(s).padStart(2,'0');
+}
+countdown();setInterval(countdown,1000);
+
+setTimeout(function(){
+if(!sessionStorage.getItem('welcomeShown')){
+document.getElementById('welcomeModal').classList.add('show');
+sessionStorage.setItem('welcomeShown','1');
+}
+},1800);
+
+function closeModal(){document.getElementById('welcomeModal').classList.remove('show')}
+
+function filterCourses(){
+const q=document.getElementById('courseSearch').value.toLowerCase().trim();
+document.querySelectorAll('#courseGrid .course-card').forEach(card=>{
+const match=card.dataset.name.toLowerCase().includes(q);
+card.style.display=match?'flex':'none';
+});
+}
+let activeFilter='all';
+function setFilter(cat,btn){
+activeFilter=cat;
+document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));
+btn.classList.add('active');
+document.querySelectorAll('#courseGrid .course-card').forEach(card=>{
+card.style.display=(cat==='all'||card.dataset.cat===cat)?'flex':'none';
+});
+filterCourses();
+}
+function demoLogin(){
+const name=document.getElementById('studentName').value.trim()||'الطالب';
+document.getElementById('studentWelcome').style.display='block';
+document.getElementById('studentWelcome').textContent='أهلًا بك يا '+name+' 👋 — هذا تسجيل دخول تجريبي فقط.';
+}
+function checkQuiz(){
+const selected=document.querySelector('input[name="q"]:checked');
+const result=document.getElementById('quizResult');
+if(!selected){result.textContent='اختر إجابة أولًا.';result.style.color='#facc15';return}
+if(selected.value==='a'){result.textContent='إجابة صحيحة! 🎉';result.style.color='#4ade80'}
+else{result.textContent='إجابة غير صحيحة. حاول مرة أخرى.';result.style.color='#fb7185'}
+}
+function toggleChat(){document.getElementById('chatWidget').classList.toggle('open')}
+function sendChat(){
+const msg=document.getElementById('chatInput').value.trim();
+if(!msg){showToast('اكتب استفسارك أولًا');return}
+window.open('https://wa.me/201500492203?text='+encodeURIComponent('مرحبًا، لدي استفسار عن المنصة: '+msg),'_blank');
+}
+let deferredPrompt;
+window.addEventListener('beforeinstallprompt',e=>{
+e.preventDefault();deferredPrompt=e;
+const b=document.getElementById('installBtn');
+if(b)b.style.display='inline-flex';
+});
+async function installSite(){
+if(!deferredPrompt){showToast('التثبيت يعتمد على دعم المتصفح وإعدادات الاستضافة');return}
+deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;
+}
+
+</script>
+
+
+<div class="modal" id="welcomeModal" onclick="if(event.target===this)closeModal()">
+<div class="modal-box">
+<button class="close" onclick="closeModal()">×</button>
+<div style="font-size:42px;margin-bottom:10px">🎓</div>
+<h2>أهلًا بك في منصة محمد رمضان الحرباوي</h2>
+<p style="color:#94a3b8;margin:10px 0 20px">تم تجهيز المنصة وتوفير تحديثات جديدة. نتمنى لك تجربة تعليمية موفقة.</p>
+<div class="actions" style="margin-bottom:0">
+<a class="btn" href="https://mhmdrmdan.yobader.com/" target="_blank">🚀 دخول المنصة</a>
+<button class="btn dark" onclick="closeModal()">متابعة الموقع</button>
+</div>
+</div>
+</div>
+
+
+<button class="chat-toggle" onclick="toggleChat()" title="المساعد">💬</button>
+<div class="chat-widget" id="chatWidget">
+<div class="chat-box">
+<div class="chat-head"><b>🤖 مساعد المنصة</b><button class="close" style="float:none" onclick="toggleChat()">×</button></div>
+<div class="chat-body">
+<div class="chat-message">مرحبًا! أنا مساعد واجهة المنصة. يمكنك كتابة سؤالك وسيتم تجهيز رسالة لإرسالها عبر واتساب.</div>
+<input class="chat-input" id="chatInput" placeholder="اكتب استفسارك...">
+<button class="btn" style="width:100%;margin-top:10px" onclick="sendChat()">إرسال عبر واتساب</button>
+</div>
+</div>
+</div>
+
+</body>
+</html>
